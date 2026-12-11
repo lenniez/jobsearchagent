@@ -699,24 +699,27 @@ companies:
 - name: Avante
   category: discovered
   unresolved_streak: 0
-- name: Hinge
-  category: discovered
-  unresolved_streak: 2
-- name: Nourish
-  category: discovered
-  unresolved_streak: 2
-- name: Regal
-  category: discovered
-  unresolved_streak: 2
 - name: HiBob
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Mariner Wealth Advisors
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Vannevar
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Whatnot
   category: discovered
+  unresolved_streak: 2
+- name: Comcast
+  category: discovered
   unresolved_streak: 1
+- name: Enverus
+  category: discovered
+  unresolved_streak: 1
+- name: Kyriba
+  category: discovered
+  unresolved_streak: 1
+- name: Pomelo Care
+  category: discovered
+  unresolved_streak: 0

@@ -959,6 +959,12 @@ resolved:
     resolved_at: '2026-07-21'
     slug: podium
     source: auto
+  pomelo care:
+    ats_type: ashby
+    display_name: Pomelo Care
+    resolved_at: '2026-12-11'
+    slug: pomelo-care
+    source: auto
   popl:
     ats_type: ashby
     display_name: Popl
@@ -1543,3 +1549,4 @@ unresolved:
 - tidal
 - nbcuniversal
 - grocery tv
+- kyriba
