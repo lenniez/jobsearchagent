@@ -699,27 +699,36 @@ companies:
 - name: Avante
   category: discovered
   unresolved_streak: 0
-- name: HiBob
-  category: discovered
-  unresolved_streak: 2
-- name: Mariner Wealth Advisors
-  category: discovered
-  unresolved_streak: 2
-- name: Vannevar
-  category: discovered
-  unresolved_streak: 2
-- name: Whatnot
-  category: discovered
-  unresolved_streak: 2
 - name: Comcast
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Enverus
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Kyriba
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Pomelo Care
   category: discovered
   unresolved_streak: 0
+- name: Mondelēz International
+  category: discovered
+  unresolved_streak: 1
+- name: Realtor.com
+  category: discovered
+  unresolved_streak: 1
+- name: Snap Inc.
+  category: discovered
+  unresolved_streak: 1
+- name: People Inc.
+  category: discovered
+  unresolved_streak: 1
+- name: Ericsson
+  category: discovered
+  unresolved_streak: 1
+- name: Box
+  category: discovered
+  unresolved_streak: 1
+- name: Superhuman
+  category: discovered
+  unresolved_streak: 1
