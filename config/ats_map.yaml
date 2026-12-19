@@ -251,6 +251,12 @@ resolved:
     resolved_at: '2026-07-21'
     slug: community
     source: auto
+  commvault systems, inc.:
+    ats_type: greenhouse
+    display_name: Commvault Systems, Inc.
+    resolved_at: '2026-12-19'
+    slug: commvault
+    source: auto
   convene:
     ats_type: greenhouse
     display_name: Convene
@@ -1551,3 +1557,4 @@ unresolved:
 - grocery tv
 - kyriba
 - box
+- cdw
