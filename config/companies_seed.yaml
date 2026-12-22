@@ -702,24 +702,30 @@ companies:
 - name: Pomelo Care
   category: discovered
   unresolved_streak: 0
-- name: Vannevar
-  category: discovered
-  unresolved_streak: 2
-- name: Teragonia
-  category: discovered
-  unresolved_streak: 2
-- name: Magnite
-  category: discovered
-  unresolved_streak: 2
 - name: Hewlett Packard Enterprise
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: UL Solutions
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Commvault Systems, Inc.
   category: discovered
   unresolved_streak: 0
 - name: CDW
+  category: discovered
+  unresolved_streak: 2
+- name: Hinge
+  category: discovered
+  unresolved_streak: 1
+- name: Kyriba
+  category: discovered
+  unresolved_streak: 1
+- name: NBCUniversal
+  category: discovered
+  unresolved_streak: 1
+- name: Box
+  category: discovered
+  unresolved_streak: 1
+- name: Fluent, Inc.
   category: discovered
   unresolved_streak: 1
