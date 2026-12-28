@@ -705,24 +705,18 @@ companies:
 - name: Commvault Systems, Inc.
   category: discovered
   unresolved_streak: 0
-- name: Hinge
-  category: discovered
-  unresolved_streak: 2
-- name: Kyriba
-  category: discovered
-  unresolved_streak: 2
-- name: NBCUniversal
-  category: discovered
-  unresolved_streak: 2
-- name: Box
-  category: discovered
-  unresolved_streak: 2
-- name: Fluent, Inc.
-  category: discovered
-  unresolved_streak: 2
 - name: Mondelēz International
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: Saint Luke's
+  category: discovered
+  unresolved_streak: 2
+- name: Nourish
+  category: discovered
+  unresolved_streak: 1
+- name: Smartly
+  category: discovered
+  unresolved_streak: 1
+- name: Citadel
   category: discovered
   unresolved_streak: 1
