@@ -705,21 +705,33 @@ companies:
 - name: Commvault Systems, Inc.
   category: discovered
   unresolved_streak: 0
-- name: Nourish
-  category: discovered
-  unresolved_streak: 2
-- name: Smartly
-  category: discovered
-  unresolved_streak: 2
-- name: Citadel
-  category: discovered
-  unresolved_streak: 2
 - name: HiBob
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: The Farmer's Dog
   category: discovered
-  unresolved_streak: 1
+  unresolved_streak: 2
 - name: CDW
+  category: discovered
+  unresolved_streak: 2
+- name: Hinge
+  category: discovered
+  unresolved_streak: 1
+- name: Magnite
+  category: discovered
+  unresolved_streak: 1
+- name: Ericsson
+  category: discovered
+  unresolved_streak: 1
+- name: GoodRx
+  category: discovered
+  unresolved_streak: 1
+- name: Zillow
+  category: discovered
+  unresolved_streak: 1
+- name: Northslope
+  category: discovered
+  unresolved_streak: 1
+- name: Altana
   category: discovered
   unresolved_streak: 1
